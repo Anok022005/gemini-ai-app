@@ -1,0 +1,5 @@
+{
+  "name": "NutriTrack AI Assistant",
+  "description": "A personal calorie tracking assistant with a built-in food database, AI-powered nutritional estimates, and monthly consistency tracking.",
+  "requestFramePermissions": []
+}
